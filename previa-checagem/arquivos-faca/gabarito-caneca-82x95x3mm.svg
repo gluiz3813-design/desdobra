@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="277.6106mm" height="109mm" viewBox="-10 -10 277.6106 109">
+  <g id="AREA_DE_IMPRESSAO" fill="none" stroke="#E4007C" stroke-width="0.25">
+    <path d="M0 0L257.6106 0L257.6106 89L0 89Z"/>
+  </g>
+  <g id="GUIAS" fill="none" stroke="#0090D4" stroke-width="0.25" stroke-dasharray="3 1.5">
+    <path d="M128.8053 0L128.8053 89M23.185 0L23.185 89M234.4256 0L234.4256 89"/>
+  </g>
+</svg>

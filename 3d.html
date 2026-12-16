@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caixa em 3D | Desdobra, por Dayall</title>
+  <meta name="description" content="Veja esta embalagem montada em 3D. Gire, aproxime e monte a caixa a partir da faca aberta.">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Desdobra">
+  <meta property="og:title" content="Veja esta caixa montada em 3D | Desdobra">
+  <meta property="og:description" content="Gire, aproxime e veja a caixa sair da faca aberta. Feito no gerador gratuito de facas da Dayall.">
+  <meta property="og:image" content="https://desdobra.dayall.com.br/og-2.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://desdobra.dayall.com.br/og-2.png">
+  <link rel="icon" href="/favicon-2.ico" sizes="32x32">
+  <link rel="icon" href="/favicon-2.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon-2.png">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="stylesheet" href="/src/ver3d.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand-home" href="/" aria-label="Desdobra, página inicial">
+      <img class="brand-logo" src="/logo-desdobra-2.svg" alt="Desdobra, por Dayall" width="158" height="22">
+    </a>
+    <a class="btn" id="open-gerador" href="/gerador">Criar a minha</a>
+  </header>
+
+  <main class="view">
+    <div class="view-head">
+      <h1 id="title">Caixa em 3D</h1>
+      <p id="measures"></p>
+    </div>
+
+    <div class="stage" id="stage">
+      <div id="three" aria-label="Caixa montada em 3D. Arraste para girar, role para aproximar." role="img"></div>
+      <svg id="flat" role="img" aria-label="Faca aberta" hidden></svg>
+      <p class="stage-msg" id="msg" hidden></p>
+      <div class="foldbar" id="foldbar" hidden>
+        <button type="button" id="fold-play">Abrir</button>
+        <label for="fold-range">Dobra</label>
+        <input type="range" id="fold-range" min="0" max="100" value="100">
+        <button type="button" id="fold-reset" class="ghost">Enquadrar</button>
+      </div>
+    </div>
+
+    <p class="view-foot">
+      <span id="hint">Arraste para girar, role ou use dois dedos para aproximar.</span>
+      <span id="foot-note">Faça uma prova em papel antes de produzir a faca de aço.</span>
+    </p>
+  </main>
+
+  <script type="module" src="/src/ver3d.js"></script>
+</body>
+</html>

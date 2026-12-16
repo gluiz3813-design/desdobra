@@ -1,0 +1,9 @@
+/* Página de privacidade: texto corrido, na mesma bancada da 404. */
+.privacy { max-width: 68ch; padding: 48px var(--pad) 64px; }
+.privacy h1 { font-size: clamp(34px, 4.6vw, 56px); margin-bottom: 14px; }
+.privacy h2 { font-size: 21px; margin: 32px 0 8px; }
+.privacy p, .privacy li { font-size: 17px; line-height: 1.55; color: var(--text); }
+.privacy-lead { color: var(--muted) !important; font-size: 18px !important; }
+.privacy ul { display: grid; gap: 8px; padding-left: 20px; list-style: disc; }
+.privacy code { font-size: 0.95em; padding: 0 4px; border-radius: 4px; background: rgba(0, 0, 0, 0.06); }
+.privacy-actions { margin-top: 36px; }

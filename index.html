@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Desdobra | Gerador de facas para embalagens, por Dayall</title>
+  <meta name="description" content="Digite as medidas e baixe a faca da caixa ou o gabarito do brinde (caneca, garrafa, copo, latinha) em PDF, SVG ou DXF, em tamanho real. Veja montado em 3D com a sua arte. Grátis e sem cadastro.">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://desdobra.dayall.com.br/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Desdobra">
+  <meta property="og:title" content="Desdobra: gerador gratuito de facas para embalagens">
+  <meta property="og:description" content="Faca de caixa e gabarito de brinde em PDF, SVG ou DXF, em tamanho real. Veja a caixa, a caneca ou a garrafa em 3D com a sua arte.">
+  <meta property="og:url" content="https://desdobra.dayall.com.br/">
+  <meta property="og:image" content="https://desdobra.dayall.com.br/og-2.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Desdobra: gerador gratuito de facas para embalagens">
+  <meta name="twitter:description" content="Digite as medidas e baixe a faca em PDF, SVG ou DXF, em tamanho real.">
+  <meta name="twitter:image" content="https://desdobra.dayall.com.br/og-2.png">
+  <link rel="icon" href="/favicon-2.ico" sizes="32x32">
+  <link rel="icon" href="/favicon-2.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon-2.png">
+  <link rel="stylesheet" href="/src/bancada.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand-home" href="/" aria-label="Desdobra, página inicial">
+      <img class="brand-logo" src="/logo-desdobra-2.svg" alt="Desdobra, por Dayall" width="158" height="22">
+    </a>
+    <nav class="top-nav" aria-label="Seções">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#modelos">Modelos</a>
+      <a href="#brindes">Brindes</a>
+      <a href="#ficha">Ficha técnica</a>
+    </nav>
+    <a class="btn btn-quiet btn-small" href="/gerador">Abrir o gerador</a>
+  </header>
+
+  <main>
+    <!-- Primeira tela: um gerador mínimo, de verdade -->
+    <section class="bench" aria-labelledby="h-hero">
+      <div class="bench-panel">
+        <h1 id="h-hero">A faca da sua caixa, na&nbsp;medida.</h1>
+        <p class="lead">Escolha o modelo, ajuste as medidas internas e baixe a faca em tamanho real. Grátis, sem cadastro, e sua arte só sai do seu computador se você compartilhar.</p>
+
+        <div class="field">
+          <p class="field-label" id="l-model">Modelo</p>
+          <div class="seg" id="hero-models" role="radiogroup" aria-labelledby="l-model"></div>
+        </div>
+
+        <div class="field">
+          <p class="field-label">Medidas internas <span>em mm</span></p>
+          <div class="measures">
+            <div class="measure" data-k="L">
+              <label for="n-L">Largura</label>
+              <input type="number" id="n-L" inputmode="numeric">
+              <input type="range" id="r-L" aria-label="Largura, em milímetros">
+            </div>
+            <div class="measure" data-k="P">
+              <label for="n-P">Profundidade</label>
+              <input type="number" id="n-P" inputmode="numeric">
+              <input type="range" id="r-P" aria-label="Profundidade, em milímetros">
+            </div>
+            <div class="measure" data-k="H">
+              <label for="n-H">Altura</label>
+              <input type="number" id="n-H" inputmode="numeric">
+              <input type="range" id="r-H" aria-label="Altura, em milímetros">
+            </div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-red" id="hero-pdf">
+            <svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0-4-4m4 4 4-4M4 16h12"/></svg>
+            Baixar PDF
+          </button>
+          <span class="alt-formats">ou <button type="button" class="link-btn" id="hero-svg">SVG</button> · <button type="button" class="link-btn" id="hero-dxf">DXF</button></span>
+        </div>
+        <p class="more">Arte, espessura do papel e aproveitamento de folha ficam no <a id="hero-cta" href="/gerador">gerador completo</a>.</p>
+      </div>
+
+      <figure class="sheet" id="sheet">
+        <svg id="demo-svg" role="img" aria-label="Faca da caixa nas medidas escolhidas. Arraste os pontos vermelhos para mudar as medidas."></svg>
+        <div class="tip" id="tip" hidden></div>
+        <figcaption class="sheet-foot">
+          <span class="sheet-size">Faca aberta <strong id="demo-size" aria-live="polite"></strong></span>
+          <span class="legend"><i class="leg-cut"></i>Corte <i class="leg-crease"></i>Vinco</span>
+          <span class="hint" id="drag-hint">Arraste os pontos vermelhos</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- A mesma faca se dobra conforme a rolagem -->
+    <section class="assemble" id="como-funciona" aria-labelledby="h-assemble">
+      <div class="assemble-steps">
+        <h2 id="h-assemble">Da folha à caixa</h2>
+        <ol>
+          <li data-step="0">
+            <span class="num" aria-hidden="true">1</span>
+            <h3>Escolha o modelo</h3>
+            <p>Cartucho, fundo automático, display, sacola, caixa de transporte, maleta e mais, além de canecas, garrafas, copos e latas. Cada um é calculado a partir das suas medidas, não é um arquivo pronto esticado.</p>
+          </li>
+          <li data-step="1">
+            <span class="num" aria-hidden="true">2</span>
+            <h3>Ajuste as medidas</h3>
+            <p>Medidas internas em milímetros e a espessura do papel. Abas, colas e linguetas acompanham cada número.</p>
+          </li>
+          <li data-step="2">
+            <span class="num" aria-hidden="true">3</span>
+            <h3>Baixe a faca</h3>
+            <p>PDF, SVG ou DXF em escala 1:1, com corte, vinco e serrilha em camadas separadas, do jeito que a gráfica e o faqueiro pedem.</p>
+          </li>
+          <li data-step="3">
+            <span class="num" aria-hidden="true">4</span>
+            <h3>Confira em 3D</h3>
+            <p>Coloque a arte sobre o PDF, carregue de volta e veja a caixa fechada. Dá para mandar o 3D por link para o cliente aprovar.</p>
+          </li>
+        </ol>
+      </div>
+      <div class="assemble-stage">
+        <div id="fold-3d"><p class="fold-wait" id="fold-wait">Carregando a caixa…</p></div>
+        <div class="fold-meter" aria-hidden="true"><span id="fold-caption"></span><i><b id="fold-bar"></b></i></div>
+      </div>
+    </section>
+
+    <!-- Os modelos: caixas e brindes -->
+    <section class="catalog" id="modelos" aria-labelledby="h-models">
+      <div class="section-head">
+        <h2 id="h-models">26 modelos: caixas e brindes</h2>
+        <p>Escolha um para ver a peça em 3D nas medidas de exemplo. No gerador você troca pelas suas.</p>
+      </div>
+      <div class="catalog-body">
+        <div id="model-list" role="group" aria-label="Modelos"></div>
+        <div class="catalog-stage">
+          <div id="cat-3d"><p class="fold-wait" id="cat-wait">Carregando o modelo…</p></div>
+          <div class="catalog-info" aria-live="polite">
+            <p class="cat-count" id="cat-count"></p>
+            <h3 id="cat-name"></h3>
+            <p id="cat-desc"></p>
+            <p class="cat-size" id="cat-size"></p>
+            <a class="btn btn-ink" id="cat-open" href="/gerador">Abrir este modelo</a>
+          </div>
+        </div>
+      </div>
+      <nav class="catalog-links" aria-label="Páginas dos modelos">
+        <h3>Conheça cada modelo</h3>
+        <!-- modelos:inicio (gerado por scripts/paginas-modelos.mjs) -->
+        <ul><li><a href="/modelos/cartucho">Caixa fundo cartucho</a></li><li><a href="/modelos/manual">Caixa fundo manual (1-2-3)</a></li><li><a href="/modelos/automatico">Caixa fundo automático</a></li><li><a href="/modelos/display-manual">Display expositor, fundo manual</a></li><li><a href="/modelos/display-automatico">Display expositor, fundo automático</a></li><li><a href="/modelos/sacola">Sacola de papel</a></li><li><a href="/modelos/transporte">Caixa para transporte</a></li><li><a href="/modelos/moldura">Caixa moldura com tampa</a></li><li><a href="/modelos/tampa-simples">Tampa e fundo, parede simples</a></li><li><a href="/modelos/alca-automatico">Caixa com alça, fundo automático</a></li><li><a href="/modelos/alca-manual">Caixa com alça, fundo manual</a></li><li><a href="/modelos/maleta">Caixa maleta com alça</a></li><li><a href="/modelos/gaveta">Caixa gaveta</a></li><li><a href="/modelos/triangular">Caixa triangular</a></li><li><a href="/modelos/piramide">Caixa pirâmide</a></li><li><a href="/modelos/poligonal">Caixa poligonal</a></li><li><a href="/modelos/travesseiro">Caixa travesseiro</a></li><li><a href="/modelos/envelope">Envelope</a></li><li><a href="/modelos/cone">Tronco de cone</a></li><li><a href="/modelos/caneca">Caneca de cerâmica</a></li><li><a href="/modelos/squeeze">Squeeze de alumínio</a></li><li><a href="/modelos/garrafa">Garrafa térmica</a></li><li><a href="/modelos/copo-termico">Copo térmico com tampa</a></li><li><a href="/modelos/long-drink">Copo long drink</a></li><li><a href="/modelos/copo-conico">Copo cônico</a></li><li><a href="/modelos/lata">Latinha</a></li></ul>
+        <!-- modelos:fim -->
+      </nav>
+    </section>
+
+    <!-- Brindes: gabarito da área de impressão + mockup em 3D -->
+    <section class="brindes" id="brindes" aria-labelledby="h-brindes">
+      <div class="brindes-text">
+        <h2 id="h-brindes">Mockup de brinde, do mesmo jeito</h2>
+        <p>Caneca, squeeze, garrafa térmica, copo térmico, long drink, copo cônico e latinha. Em vez da faca, sai o gabarito da área de impressão em tamanho real.</p>
+        <div class="brindes-cta">
+          <a class="btn btn-ink" href="/gerador?modelo=caneca">Fazer o mockup de uma caneca</a>
+        </div>
+      </div>
+      <ol class="brindes-steps">
+        <li><span class="num" aria-hidden="true">1</span><p><strong>Baixe o gabarito</strong> nas medidas do produto, em PDF, SVG ou DXF.</p></li>
+        <li><span class="num" aria-hidden="true">2</span><p><strong>Monte a arte por cima</strong> no programa que você já usa.</p></li>
+        <li><span class="num" aria-hidden="true">3</span><p><strong>Envie de volta</strong> e veja o produto em 3D. Mande o link para o cliente aprovar.</p></li>
+      </ol>
+    </section>
+
+    <!-- Ficha técnica viva -->
+    <section class="ficha" id="ficha" aria-labelledby="h-ticket">
+      <div class="ficha-text">
+        <h2 id="h-ticket">A conta vem junto</h2>
+        <p>Toda faca sai com a ficha técnica: tamanho aberto, metros de lâmina de corte e de vinco e quantas peças cabem na folha. São os números que o faqueiro e a gráfica pedem para orçar.</p>
+        <p class="ficha-note">Esta é a ficha da caixa lá de cima. Mude as medidas e ela muda junto.</p>
+      </div>
+      <div class="ticket" aria-live="polite">
+        <p class="ticket-title" id="ticket-title">Ficha técnica</p>
+        <dl id="ticket-rows"></dl>
+        <p class="ticket-foot">PDF, SVG e DXF em escala 1:1 · corte, vinco e serrilha em camadas</p>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="h-closing">
+      <h2 id="h-closing">Pronto para a próxima embalagem?</h2>
+      <a class="btn btn-red" id="closing-cta" href="/gerador">Abrir o gerador</a>
+      <p class="warning">
+        <svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3 2 17h16L10 3Zm0 5v4m0 2.5v.5"/></svg>
+        Faça sempre uma prova em papel antes de mandar produzir a faca de aço.
+      </p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-brand">
+      <img class="foot-logo" src="/logo-desdobra-por-dayall.svg" alt="Desdobra, por Dayall" width="200" height="43">
+      <p>Ferramenta gratuita da Dayall, agência que cria e produz embalagens.</p>
+    </div>
+    <div class="foot-cta">
+      <p>Precisa da arte ou da produção da embalagem?</p>
+      <a class="btn btn-quiet btn-small" href="https://wa.me/5511950272722?text=Ol%C3%A1%20Dayall%2C%20vim%20pela%20Desdobra%20e%20quero%20um%20or%C3%A7amento" rel="noopener">Falar com a Dayall no WhatsApp</a>
+    </div>
+    <ul class="foot-links">
+      <li><a href="https://www.dayall.com.br" rel="noopener">dayall.com.br</a></li>
+      <li><a href="https://pdfall.dayall.com.br" rel="noopener">PDFall, outra ferramenta grátis da Dayall</a></li>
+      <li><a href="/gerador">Gerador de facas</a></li>
+      <li><a href="/privacidade">Privacidade</a></li>
+    </ul>
+    <p class="foot-legal">© 2026 Dayall. Todos os direitos reservados.</p>
+  </footer>
+  <script type="module" src="/src/landing.js"></script>
+</body>
+</html>

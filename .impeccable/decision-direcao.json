@@ -1,0 +1,77 @@
+{
+  "title": "Escolha o mundo visual da Desdobra",
+  "question": "O sorteio indicou a Caixa de transporte. Fique com ela, troque por uma alternativa ou sorteie de novo.",
+  "options": [
+    {
+      "id": "assigned",
+      "label": "Caixa de transporte",
+      "kicker": "O SORTEIO",
+      "lineage": "papelão ondulado impresso em flexografia: carimbo do fabricante, pictogramas de manuseio, bloco de medidas",
+      "thesis": "A página é a lateral de uma caixa de papelão de verdade: as medidas que você digita viram o carimbo impresso nela, e a faca sai dali.",
+      "palette": ["#c9a46e", "#1a1714", "#ff0019", "#efe3cc"],
+      "materials": ["papelão kraft ondulado", "tinta flexo preta e vermelha", "fita adesiva", "carimbo de borracha"],
+      "viewport": "Fundo kraft de ponta a ponta. À esquerda, em letras condensadas de impressão flexo, o título; no centro, o bloco de medidas da caixa (C × L × A) é o próprio formulário, com os números grandes em estêncil; ao lado, a faca aberta impressa em linha preta e vincos vermelhos, que se redesenha enquanto você digita. O botão é um carimbo vermelho: Gerar a faca.",
+      "risk": "Se o papelão virar só uma textura de fundo, vira enfeite; o bloco de medidas tem que ser o formulário de verdade.",
+      "raised": [
+        {"from": "Mapa de orientação", "raise": "Linguagem de cores fixa e respeitada em todo o site: preto é faca, vermelho é vinco, laranja é serrilha. Nenhuma cor decorativa fora disso."},
+        {"from": "Espécime tipográfico", "raise": "Hierarquia só por contraste de escala: números de medida enormes contra rótulos pequenos, sem caixas e sombras para separar."},
+        {"from": "Sequência de Saul Bass", "raise": "Uma ideia por seção, em composição assimétrica, em vez de grades de cartões iguais."}
+      ]
+    },
+    {
+      "id": "model-pick",
+      "label": "Prancha técnica de faca",
+      "kicker": "ESCOLHA DO DESIGNER",
+      "lineage": "desenho técnico do faqueiro: carimbo de título, cotas, legenda de camadas",
+      "thesis": "Cada modelo é uma prancha técnica com carimbo, cotas e legenda, como a que o faqueiro manda para aprovação.",
+      "palette": ["#f4f4ef", "#141414", "#1763c2", "#ff0019"],
+      "materials": ["papel sulfite", "linha técnica fina", "carimbo de título"],
+      "viewport": "Uma prancha branca ocupando a tela, com a faca cotada no centro e o carimbo no canto inferior direito, onde ficam as medidas editáveis.",
+      "risk": "É a direção mais familiar: muitos sites de ferramenta técnica já usam o visual de planta."
+    },
+    {
+      "id": "challenger-orienteering",
+      "label": "Mapa de orientação",
+      "verdict": "declined",
+      "lineage": "mapas ISOM de corrida de orientação",
+      "palette": ["#ffffff", "#9c6a3a", "#7a2bbf"],
+      "materials": ["curvas de nível", "rota em roxo"],
+      "case": "Funde mal: designers e pequenas marcas não se reconhecem num mapa de orientação.",
+      "kept": "Linguagem de cores fixa por camada (faca, vinco, serrilha).",
+      "hero": "https://impeccable.style/worlds/cards/notation-diagram-systems-orienteering-map-hero.webp"
+    },
+    {
+      "id": "challenger-specimen",
+      "label": "Espécime tipográfico",
+      "verdict": "declined",
+      "lineage": "espécimes interativos de fontes variáveis",
+      "palette": ["#fafafa", "#111111"],
+      "materials": ["papel branco", "tinta preta"],
+      "case": "Funde mal: o produto é a caixa, não a letra.",
+      "kept": "Hierarquia só por escala.",
+      "hero": "https://impeccable.style/worlds/cards/variable-font-specimen-hero.webp"
+    },
+    {
+      "id": "challenger-bass",
+      "label": "Sequência de Saul Bass",
+      "verdict": "declined",
+      "lineage": "aberturas de filme em papel recortado",
+      "palette": ["#e2591e", "#141414", "#efe6d6"],
+      "materials": ["papel recortado"],
+      "case": "Funde mal: bonito, mas não mostra a faca nem as medidas.",
+      "kept": "Uma ideia por seção, assimétrica.",
+      "hero": "https://impeccable.style/worlds/cards/posters-covers-sleeves-saul-bass-title-hero.webp"
+    }
+  ],
+  "reroll": { "registers": ["safer", "bolder"] },
+  "canon": true,
+  "canonCard": {
+    "label": "O padrão da categoria",
+    "thesis": "O site de ferramenta online feito com capricho: título, prévia do produto e lista de modelos.",
+    "palette": ["#ffffff", "#141414", "#ff0019"],
+    "materials": ["grade limpa", "prévia 3D"],
+    "viewport": "Título e botão à esquerda, prévia da caixa à direita, modelos em grade abaixo.",
+    "risk": "Igual aos concorrentes por definição, e é o que hoje parece feito por IA."
+  },
+  "steer": true
+}

@@ -1,0 +1,27 @@
+/* Desdobra: valores oficiais da identidade. A fonte Instrument Sans já é carregada pelo site. */
+:root {
+  --brand: #FF0019;
+  --red: #E1001A;
+  --red-hover: #B80015;
+  --ink: #0F1112;
+  --muted: #545A62;
+  --bg: #F3F4F5;
+  --surface: #FFFFFF;
+  --line: #DDE0E4;
+  --line-strong: #BFC4CA;
+  --grid: #E9ECEF;
+  --vinco: #1763C2;
+  --serrilha: #C96A00;
+  --page-pad-min: 16px;
+  --page-pad-max: 56px;
+  --header-height: 60px;
+  --logo-height: 22px;
+  --logo-height-mobile: 20px;
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --shadow-button: 0 1px 2px rgba(120, 0, 10, 0.25), 0 6px 16px -8px rgba(225, 0, 26, 0.6);
+  --page-pad: clamp(16px, 4vw, 56px);
+  --font-sans: "Instrument Sans Variable", "Instrument Sans", "Segoe UI", system-ui, sans-serif;
+}

@@ -1,0 +1,31 @@
+/* Páginas de modelo (/modelos/[id]): texto, desenho da faca e campos. */
+.modelo { max-width: 960px; padding: 28px var(--pad) 56px; }
+.modelo-trilha { font-size: 14px; color: var(--muted); margin-bottom: 14px; }
+.modelo-trilha a { color: inherit; text-underline-offset: 3px; }
+.modelo h1 { font-size: clamp(32px, 4.4vw, 54px); line-height: 1.05; max-width: 18ch; margin-bottom: 14px; }
+.modelo-lead { font-size: 19px; line-height: 1.5; color: var(--muted); max-width: 58ch; margin-bottom: 20px; }
+.modelo-figura { margin: 32px 0; padding: 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.modelo-svg { display: block; width: 100%; height: auto; max-height: 60vh; }
+.modelo-svg path { fill: none; stroke-width: 1.4; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+.modelo-svg .faca { stroke: var(--ink); }
+.modelo-svg .vinco { stroke: var(--vinco); stroke-dasharray: 7 4; }
+.modelo-svg .serrilha { stroke: #c96a00; stroke-dasharray: 1.5 4.5; stroke-width: 2; }
+.modelo-figura figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; margin-top: 14px; font-size: 14.5px; color: var(--muted); }
+.modelo-legenda { display: inline-flex; gap: 16px; }
+.lg::before { content: ''; display: inline-block; width: 24px; margin-right: 6px; vertical-align: middle; border-top: 2px solid var(--ink); }
+.lg-vinco::before { border-top: 2px dashed var(--vinco); }
+.modelo-texto { max-width: 68ch; }
+.modelo-texto h2 { font-size: 22px; margin: 34px 0 10px; }
+.modelo-texto p { font-size: 17px; line-height: 1.6; margin-bottom: 12px; }
+.modelo-campos { width: 100%; border-collapse: collapse; font-size: 15.5px; }
+.modelo-campos th, .modelo-campos td { padding: 9px 10px 9px 0; border-bottom: 1px solid var(--line); text-align: left; }
+.modelo-campos thead th { font-size: 13px; color: var(--muted); font-weight: 600; }
+.modelo-campos td { font-variant-numeric: tabular-nums; }
+.modelo-ficha { display: grid; grid-template-columns: auto 1fr; gap: 6px 24px; font-size: 16px; margin-bottom: 14px; }
+.modelo-ficha dt { color: var(--muted); }
+.modelo-ficha dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.modelo-outros { display: flex; flex-wrap: wrap; gap: 8px 20px; padding: 0; list-style: none; font-size: 16px; }
+.modelo-outros a { color: var(--ink); text-underline-offset: 3px; }
+.modelo-rodape { padding: 24px var(--pad) 40px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+.modelo-rodape a { color: inherit; }
+.top .btn { margin-left: auto; }

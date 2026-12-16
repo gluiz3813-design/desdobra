@@ -1,0 +1,31 @@
+// Nomes curtos dos modelos, para listas estreitas (coluna do notebook, links da home).
+// O nome completo continua em models.js.
+export const CURTO = {
+  cartucho: 'Cartucho',
+  manual: 'Fundo 1-2-3',
+  automatico: 'Fundo automático',
+  'display-manual': 'Display manual',
+  'display-automatico': 'Display automático',
+  sacola: 'Sacola',
+  transporte: 'Transporte',
+  moldura: 'Moldura',
+  'tampa-simples': 'Tampa e fundo',
+  'alca-automatico': 'Alça, fundo automático',
+  'alca-manual': 'Alça, fundo manual',
+  maleta: 'Maleta',
+  gaveta: 'Gaveta',
+  triangular: 'Triangular',
+  piramide: 'Pirâmide',
+  poligonal: 'Poligonal',
+  travesseiro: 'Travesseiro',
+  envelope: 'Envelope',
+  cone: 'Tronco de cone',
+  caneca: 'Caneca',
+  squeeze: 'Squeeze',
+  garrafa: 'Garrafa térmica',
+  'copo-termico': 'Copo térmico',
+  'long-drink': 'Long drink',
+  'copo-conico': 'Copo cônico',
+  lata: 'Latinha',
+};
+export const curto = (m) => CURTO[m.id] || m.nome;

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacidade | Desdobra, por Dayall</title>
+  <meta name="description" content="O que o Desdobra guarda e o que não guarda: a arte fica no seu navegador e só sai, cifrada, quando você compartilha o 3D. O link vale 3 dias.">
+  <link rel="canonical" href="https://desdobra.dayall.com.br/privacidade">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="/favicon-2.ico" sizes="32x32">
+  <link rel="icon" href="/favicon-2.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon-2.png">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="stylesheet" href="/src/bancada.css">
+  <link rel="stylesheet" href="/src/notfound.css">
+  <link rel="stylesheet" href="/src/privacidade.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand-home" href="/" aria-label="Desdobra, página inicial">
+        <img class="brand-logo" src="/logo-desdobra-2.svg" alt="Desdobra, por Dayall" width="158" height="22">
+      </a>
+    <a class="btn btn-quiet btn-small" href="/gerador">Abrir o gerador</a>
+  </header>
+
+  <main class="privacy">
+    <h1>Privacidade</h1>
+    <p class="privacy-lead">O Desdobra é gratuito e não pede cadastro. Isto é o que acontece com o que você coloca nele.</p>
+
+    <h2>A faca e as medidas</h2>
+    <p>O desenho da faca e os arquivos PDF, SVG e DXF são feitos no seu navegador. As medidas e o último modelo usado ficam guardados só no seu aparelho, para o gerador abrir como você deixou.</p>
+
+    <h2>A arte que você envia</h2>
+    <p>Para ver a arte no 3D, o arquivo é aberto no seu navegador. Ele não vai para nenhum servidor enquanto você não clicar em Compartilhar.</p>
+
+    <h2>Quando você compartilha o 3D</h2>
+    <ul>
+      <li>Uma cópia reduzida da arte, em JPG, é criptografada no seu navegador (AES-GCM de 256 bits) antes de sair dele.</li>
+      <li>A chave fica no próprio link, depois do <code>#</code>. Essa parte do endereço não é enviada a servidor nenhum, então o arquivo guardado não pode ser aberto sem o link completo, nem pela Dayall.</li>
+      <li>O link vale 3 dias. Depois disso ele para de abrir e o arquivo cifrado é apagado do armazenamento automaticamente.</li>
+      <li>Quem tiver o link completo vê a arte. Mande só para quem deve ver.</li>
+    </ul>
+
+    <h2>Contato</h2>
+    <p>Dúvidas sobre privacidade: fale com a Dayall pelo <a class="text-link" href="https://wa.me/5511950272722" rel="noopener">WhatsApp</a>.</p>
+
+    <p class="privacy-actions"><a class="btn btn-red" href="/gerador">Abrir o gerador</a></p>
+  </main>
+  <script type="module" src="/src/notfound.js"></script>
+</body>
+</html>

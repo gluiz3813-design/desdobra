@@ -1,0 +1,8 @@
+/* Página 404 na bancada. */
+.notfound { min-height: calc(100svh - var(--bar-h)); display: grid; align-content: center; justify-items: start; gap: 18px; padding: 48px var(--pad); }
+.notfound-mark { display: block; width: 72px; height: 72px; }
+.notfound h1 { font-size: clamp(34px, 4.6vw, 60px); max-width: 16ch; }
+.notfound p { font-size: 18px; color: var(--muted); max-width: 46ch; }
+.notfound-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; margin-top: 8px; }
+.notfound .text-link { font-weight: 600; }
+.top .btn { margin-left: auto; }

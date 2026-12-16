@@ -1,0 +1,541 @@
+{
+ "cartucho#0": {
+  "w": 259.4,
+  "h": 240.8,
+  "corte": 1161.199,
+  "vinco": 958.4,
+  "serrilha": 0
+ },
+ "cartucho#1": {
+  "w": 459.4,
+  "h": 364.8,
+  "corte": 1902.911,
+  "vinco": 1694.4,
+  "serrilha": 0
+ },
+ "cartucho#2": {
+  "w": 261.5,
+  "h": 242,
+  "corte": 1171.553,
+  "vinco": 959,
+  "serrilha": 0
+ },
+ "manual#0": {
+  "w": 259.4,
+  "h": 211.829,
+  "corte": 1169.212,
+  "vinco": 957.4,
+  "serrilha": 0
+ },
+ "manual#1": {
+  "w": 459.4,
+  "h": 346.033,
+  "corte": 1985.084,
+  "vinco": 1693.4,
+  "serrilha": 0
+ },
+ "manual#2": {
+  "w": 261.5,
+  "h": 213.193,
+  "corte": 1177.288,
+  "vinco": 957,
+  "serrilha": 0
+ },
+ "automatico#0": {
+  "w": 259.4,
+  "h": 206.86,
+  "corte": 1084.897,
+  "vinco": 1011.706,
+  "serrilha": 0
+ },
+ "automatico#1": {
+  "w": 459.4,
+  "h": 323.86,
+  "corte": 1804.133,
+  "vinco": 1775.99,
+  "serrilha": 0
+ },
+ "automatico#2": {
+  "w": 261.5,
+  "h": 208.15,
+  "corte": 1094.94,
+  "vinco": 1012.154,
+  "serrilha": 0
+ },
+ "display-manual#0": {
+  "w": 299.4,
+  "h": 267.289,
+  "corte": 1418.446,
+  "vinco": 1117.4,
+  "serrilha": 306.119
+ },
+ "display-manual#1": {
+  "w": 519.4,
+  "h": 418.479,
+  "corte": 2389.632,
+  "vinco": 1949.4,
+  "serrilha": 587.285
+ },
+ "display-manual#2": {
+  "w": 301.5,
+  "h": 268.653,
+  "corte": 1425.62,
+  "vinco": 1117,
+  "serrilha": 308.214
+ },
+ "display-automatico#0": {
+  "w": 299.4,
+  "h": 259.86,
+  "corte": 1339.541,
+  "vinco": 1199.99,
+  "serrilha": 306.119
+ },
+ "display-automatico#1": {
+  "w": 519.4,
+  "h": 403.8,
+  "corte": 2210.586,
+  "vinco": 2074.416,
+  "serrilha": 587.285
+ },
+ "display-automatico#2": {
+  "w": 301.5,
+  "h": 261.15,
+  "corte": 1348.88,
+  "vinco": 1200.439,
+  "serrilha": 308.214
+ },
+ "sacola#0": {
+  "w": 580,
+  "h": 360,
+  "corte": 2005.664,
+  "vinco": 4465.685,
+  "serrilha": 0
+ },
+ "sacola#1": {
+  "w": 1060,
+  "h": 567,
+  "corte": 3379.664,
+  "vinco": 7402.244,
+  "serrilha": 0
+ },
+ "sacola#2": {
+  "w": 580,
+  "h": 360,
+  "corte": 2005.664,
+  "vinco": 4465.685,
+  "serrilha": 0
+ },
+ "transporte#0": {
+  "w": 460,
+  "h": 487.5,
+  "corte": 2828.212,
+  "vinco": 2258,
+  "serrilha": 0
+ },
+ "transporte#1": {
+  "w": 828,
+  "h": 763.5,
+  "corte": 4569.407,
+  "vinco": 3826,
+  "serrilha": 0
+ },
+ "transporte#2": {
+  "w": 487,
+  "h": 498.75,
+  "corte": 2934.076,
+  "vinco": 2298.5,
+  "serrilha": 0
+ },
+ "moldura#0": {
+  "w": 860,
+  "h": 377,
+  "corte": 3847.529,
+  "vinco": 5012,
+  "serrilha": 0
+ },
+ "moldura#1": {
+  "w": 1440,
+  "h": 567,
+  "corte": 6326.826,
+  "vinco": 8492,
+  "serrilha": 0
+ },
+ "moldura#2": {
+  "w": 896,
+  "h": 401,
+  "corte": 3983.905,
+  "vinco": 5198,
+  "serrilha": 0
+ },
+ "tampa-simples#0": {
+  "w": 470,
+  "h": 201,
+  "corte": 1891.801,
+  "vinco": 1304,
+  "serrilha": 0
+ },
+ "tampa-simples#1": {
+  "w": 840,
+  "h": 321,
+  "corte": 2971.801,
+  "vinco": 2244,
+  "serrilha": 0
+ },
+ "tampa-simples#2": {
+  "w": 476,
+  "h": 202.5,
+  "corte": 1915.801,
+  "vinco": 1316,
+  "serrilha": 0
+ },
+ "alca-automatico#0": {
+  "w": 719.75,
+  "h": 360.525,
+  "corte": 3788.675,
+  "vinco": 2634.192,
+  "serrilha": 0
+ },
+ "alca-automatico#1": {
+  "w": 1309.75,
+  "h": 520.525,
+  "corte": 5395.343,
+  "vinco": 4791.974,
+  "serrilha": 0
+ },
+ "alca-automatico#2": {
+  "w": 722.375,
+  "h": 362.813,
+  "corte": 3806.693,
+  "vinco": 2636.378,
+  "serrilha": 0
+ },
+ "alca-manual#0": {
+  "w": 719.75,
+  "h": 387.387,
+  "corte": 4064.229,
+  "vinco": 2480.75,
+  "serrilha": 0
+ },
+ "alca-manual#1": {
+  "w": 1309.75,
+  "h": 611.807,
+  "corte": 5969.451,
+  "vinco": 4560.75,
+  "serrilha": 0
+ },
+ "alca-manual#2": {
+  "w": 722.375,
+  "h": 389.586,
+  "corte": 4080.189,
+  "vinco": 2481.875,
+  "serrilha": 0
+ },
+ "maleta#0": {
+  "w": 501.418,
+  "h": 854.8,
+  "corte": 4652.531,
+  "vinco": 2971.956,
+  "serrilha": 0
+ },
+ "maleta#1": {
+  "w": 744.266,
+  "h": 1518.8,
+  "corte": 6913.92,
+  "vinco": 5351.556,
+  "serrilha": 0
+ },
+ "maleta#2": {
+  "w": 511.387,
+  "h": 866.8,
+  "corte": 4693.87,
+  "vinco": 3014.098,
+  "serrilha": 0
+ },
+ "gaveta#0": {
+  "w": 589.75,
+  "h": 316,
+  "corte": 2322.545,
+  "vinco": 2654,
+  "serrilha": 0
+ },
+ "gaveta#1": {
+  "w": 1036.75,
+  "h": 484,
+  "corte": 3888.044,
+  "vinco": 4392,
+  "serrilha": 0
+ },
+ "gaveta#2": {
+  "w": 613.375,
+  "h": 325,
+  "corte": 2391.428,
+  "vinco": 2711,
+  "serrilha": 0
+ },
+ "triangular#0": {
+  "w": 250.923,
+  "h": 311.87,
+  "corte": 1011.415,
+  "vinco": 1051.485,
+  "serrilha": 0
+ },
+ "triangular#1": {
+  "w": 385.046,
+  "h": 542.929,
+  "corte": 1643.516,
+  "vinco": 1760.686,
+  "serrilha": 0
+ },
+ "triangular#2": {
+  "w": 252.343,
+  "h": 313.976,
+  "corte": 1017.547,
+  "vinco": 1053.548,
+  "serrilha": 0
+ },
+ "piramide#0": {
+  "w": 320.401,
+  "h": 320.401,
+  "corte": 1056.577,
+  "vinco": 360,
+  "serrilha": 0
+ },
+ "piramide#1": {
+  "w": 589.008,
+  "h": 589.008,
+  "corte": 1854.168,
+  "vinco": 720,
+  "serrilha": 0
+ },
+ "piramide#2": {
+  "w": 320.401,
+  "h": 320.401,
+  "corte": 1056.577,
+  "vinco": 360,
+  "serrilha": 0
+ },
+ "poligonal#0": {
+  "w": 260,
+  "h": 250.688,
+  "corte": 1174.201,
+  "vinco": 1070,
+  "serrilha": 0
+ },
+ "poligonal#1": {
+  "w": 260,
+  "h": 320.688,
+  "corte": 1314.201,
+  "vinco": 1490,
+  "serrilha": 0
+ },
+ "poligonal#2": {
+  "w": 260,
+  "h": 250.688,
+  "corte": 1174.201,
+  "vinco": 1060,
+  "serrilha": 0
+ },
+ "travesseiro#0": {
+  "w": 193.5,
+  "h": 186,
+  "corte": 715.529,
+  "vinco": 697.249,
+  "serrilha": 0
+ },
+ "travesseiro#1": {
+  "w": 375,
+  "h": 291,
+  "corte": 1269.36,
+  "vinco": 1249.049,
+  "serrilha": 0
+ },
+ "travesseiro#2": {
+  "w": 193.5,
+  "h": 186,
+  "corte": 715.529,
+  "vinco": 697.249,
+  "serrilha": 0
+ },
+ "envelope#0": {
+  "w": 202.12,
+  "h": 243.8,
+  "corte": 800.406,
+  "vinco": 556,
+  "serrilha": 0
+ },
+ "envelope#1": {
+  "w": 375,
+  "h": 412.976,
+  "corte": 1443.85,
+  "vinco": 1039.6,
+  "serrilha": 0
+ },
+ "envelope#2": {
+  "w": 202.12,
+  "h": 243.8,
+  "corte": 800.406,
+  "vinco": 556,
+  "serrilha": 0
+ },
+ "cone#0": {
+  "w": 254.26,
+  "h": 114.864,
+  "corte": 635.753,
+  "vinco": 91.819,
+  "serrilha": 0
+ },
+ "cone#1": {
+  "w": 259.82,
+  "h": 172.52,
+  "corte": 768.081,
+  "vinco": 157.983,
+  "serrilha": 0
+ },
+ "cone#2": {
+  "w": 254.26,
+  "h": 114.864,
+  "corte": 635.753,
+  "vinco": 91.819,
+  "serrilha": 0
+ },
+ "caneca#0": {
+  "w": 257.611,
+  "h": 89,
+  "corte": 693.221,
+  "vinco": 267,
+  "serrilha": 0
+ },
+ "caneca#2": {
+  "w": 257.611,
+  "h": 89,
+  "corte": 693.221,
+  "vinco": 267,
+  "serrilha": 0
+ },
+ "squeeze#0": {
+  "w": 207.345,
+  "h": 150,
+  "corte": 714.69,
+  "vinco": 150,
+  "serrilha": 0
+ },
+ "squeeze#1": {
+  "w": 207.345,
+  "h": 255,
+  "corte": 924.69,
+  "vinco": 255,
+  "serrilha": 0
+ },
+ "squeeze#2": {
+  "w": 207.345,
+  "h": 150,
+  "corte": 714.69,
+  "vinco": 150,
+  "serrilha": 0
+ },
+ "garrafa#0": {
+  "w": 226.195,
+  "h": 180,
+  "corte": 812.389,
+  "vinco": 180,
+  "serrilha": 0
+ },
+ "garrafa#1": {
+  "w": 226.195,
+  "h": 306,
+  "corte": 1064.389,
+  "vinco": 306,
+  "serrilha": 0
+ },
+ "garrafa#2": {
+  "w": 226.195,
+  "h": 180,
+  "corte": 812.389,
+  "vinco": 180,
+  "serrilha": 0
+ },
+ "copo-termico#0": {
+  "w": 235.619,
+  "h": 150,
+  "corte": 771.239,
+  "vinco": 150,
+  "serrilha": 0
+ },
+ "copo-termico#1": {
+  "w": 235.619,
+  "h": 255,
+  "corte": 981.239,
+  "vinco": 255,
+  "serrilha": 0
+ },
+ "copo-termico#2": {
+  "w": 235.619,
+  "h": 150,
+  "corte": 771.239,
+  "vinco": 150,
+  "serrilha": 0
+ },
+ "long-drink#0": {
+  "w": 188.496,
+  "h": 130,
+  "corte": 636.991,
+  "vinco": 130,
+  "serrilha": 0
+ },
+ "long-drink#1": {
+  "w": 188.496,
+  "h": 221,
+  "corte": 818.991,
+  "vinco": 221,
+  "serrilha": 0
+ },
+ "long-drink#2": {
+  "w": 188.496,
+  "h": 130,
+  "corte": 636.991,
+  "vinco": 130,
+  "serrilha": 0
+ },
+ "copo-conico#0": {
+  "w": 275.774,
+  "h": 124.965,
+  "corte": 695.409,
+  "vinco": 105.802,
+  "serrilha": 0
+ },
+ "copo-conico#1": {
+  "w": 280.296,
+  "h": 190.393,
+  "corte": 841.751,
+  "vinco": 178.973,
+  "serrilha": 0
+ },
+ "copo-conico#2": {
+  "w": 275.774,
+  "h": 124.965,
+  "corte": 695.409,
+  "vinco": 105.802,
+  "serrilha": 0
+ },
+ "lata#0": {
+  "w": 207.345,
+  "h": 100,
+  "corte": 614.69,
+  "vinco": 100,
+  "serrilha": 0
+ },
+ "lata#1": {
+  "w": 207.345,
+  "h": 170,
+  "corte": 754.69,
+  "vinco": 170,
+  "serrilha": 0
+ },
+ "lata#2": {
+  "w": 207.345,
+  "h": 100,
+  "corte": 614.69,
+  "vinco": 100,
+  "serrilha": 0
+ }
+}

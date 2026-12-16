@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <link rel="canonical" href="https://desdobra.dayall.com.br/gerador">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gerador de facas | Desdobra, por Dayall</title>
+  <meta name="description" content="Gere a faca da sua embalagem a partir das medidas, baixe em PDF, SVG ou DXF e veja a caixa montada em 3D com a sua arte. Gratuito.">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Desdobra">
+  <meta property="og:title" content="Gerador de facas para embalagens | Desdobra">
+  <meta property="og:description" content="Escolha o modelo, digite as medidas e baixe a faca em PDF, SVG ou DXF, em escala real.">
+  <meta property="og:url" content="https://desdobra.dayall.com.br/gerador">
+  <meta property="og:image" content="https://desdobra.dayall.com.br/og-2.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://desdobra.dayall.com.br/og-2.png">
+  <link rel="icon" href="/favicon-2.ico" sizes="32x32">
+  <link rel="icon" href="/favicon-2.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon-2.png">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="stylesheet" href="/src/style.css">
+  <link rel="stylesheet" href="/src/style-ux.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="top">
+      <p class="brand">
+        <a class="brand-home" href="/" aria-label="Desdobra, voltar à página inicial">
+        <img class="brand-logo" src="/logo-desdobra-2.svg" alt="Desdobra, por Dayall" width="158" height="22">
+      </a>
+      </p>
+      <p class="top-note">Gratuito. Sua arte só sai do computador se você compartilhar.</p>
+    </header>
+
+    <nav class="models" id="models" aria-labelledby="h-models">
+      <button type="button" class="models-toggle" id="models-toggle" aria-expanded="false" aria-controls="model-list">
+        <span class="num">1</span><span class="models-toggle-text">Modelos</span>
+      </button>
+      <h2 class="step" id="h-models"><span class="num">1</span>Escolha o modelo</h2>
+      <div id="model-list"></div>
+    </nav>
+
+    <main class="stage">
+      <header class="stage-head">
+        <div class="stage-title">
+          <h1 id="model-name"></h1>
+          <p id="model-desc"></p>
+        </div>
+        <ul class="legend" aria-label="Legenda das linhas">
+          <li><svg width="28" height="8" aria-hidden="true"><line class="lg-faca" x1="0" y1="4" x2="28" y2="4"/></svg><span data-t="lg-faca">Faca (corte)</span></li>
+          <li><svg width="28" height="8" aria-hidden="true"><line class="lg-vinco" x1="0" y1="4" x2="28" y2="4"/></svg><span data-t="lg-vinco">Vinco (dobra)</span></li>
+          <li data-t-hide="brinde"><svg width="28" height="8" aria-hidden="true"><line class="lg-serrilha" x1="0" y1="4" x2="28" y2="4"/></svg>Serrilha</li>
+        </ul>
+      </header>
+      <div class="views" role="tablist" aria-label="Visualização">
+        <button type="button" role="tab" id="tab-2d" aria-selected="true" aria-controls="mat" data-t="tab-2d">Faca aberta</button>
+        <button type="button" role="tab" id="tab-3d" aria-selected="false" aria-controls="mat3d" data-t="tab-3d">Caixa montada em 3D</button>
+      </div>
+      <div class="canvas-wrap">
+        <div class="mat" id="mat" role="tabpanel" aria-labelledby="tab-2d">
+          <svg id="preview" role="img" aria-label="Faca planificada"></svg>
+        </div>
+        <div class="mat mat3d" id="mat3d" role="tabpanel" aria-labelledby="tab-3d" hidden>
+          <div id="three"></div>
+          <p class="mat-empty" id="no3d" hidden>Este modelo tem superfícies curvas, e a montagem 3D ainda não as mostra. A faca aberta e os downloads funcionam normalmente.</p>
+          <div class="foldbar">
+            <button type="button" id="fold-play" data-t-hide="curvo">Montar</button>
+            <label for="fold-range" data-t-hide="curvo">Dobra</label>
+            <input type="range" id="fold-range" min="0" max="100" value="100" data-t-hide="curvo">
+            <button type="button" id="fold-reset" class="ghost">Enquadrar</button>
+            <button type="button" id="share-3d" class="ghost share">Compartilhar</button>
+          </div>
+          <p class="share-status" id="share-status" role="status" aria-live="polite" hidden></p>
+          <a class="share-privacy" href="/privacidade" target="_blank" rel="noopener">Como a arte compartilhada é protegida</a>
+        </div>
+        <p class="mat-empty" id="mat-empty" hidden>Corrija as medidas para ver a faca.</p>
+      </div>
+      <footer class="stage-foot">
+        <span id="flat-size"></span>
+        <span class="hint" id="hint"></span>
+      </footer>
+    </main>
+
+    <aside class="panel" aria-label="Medidas, download e arte">
+      <section id="step-measures">
+        <h2 class="step"><span class="num">2</span><span data-t="h-measures">Informe as medidas internas</span></h2>
+        <form id="params" novalidate></form>
+        <ul id="errors" class="errors" aria-live="polite"></ul>
+        <button type="button" id="reset" class="link">Voltar às medidas de exemplo</button>
+      </section>
+
+      <section>
+        <h2 class="step plain" data-t="h-art">Depois: veja sua arte na caixa</h2>
+        <ol class="howto">
+          <li>Abra o PDF baixado no seu programa de arte.</li>
+          <li data-t="howto-2">Monte a arte por cima da faca, sem mudar o tamanho da página.</li>
+          <li>Exporte em PDF, PNG ou JPG e envie aqui.</li>
+        </ol>
+        <input type="file" id="art-file" accept=".pdf,.png,.jpg,.jpeg,.webp,application/pdf,image/png,image/jpeg,image/webp" hidden>
+        <div class="downloads">
+          <button type="button" class="dl" id="art-pick">Enviar arte</button>
+          <button type="button" class="dl" id="art-demo">Ver com arte de exemplo</button>
+          <button type="button" class="dl" id="art-remove" hidden>Remover arte</button>
+        </div>
+        <p id="art-status" class="art-status" aria-live="polite"></p>
+        <label class="check" id="art-lines-row" hidden><input type="checkbox" id="art-lines" checked> <span data-t="art-lines">Mostrar as linhas da faca sobre a arte</span></label>
+      </section>
+
+      <details>
+        <summary data-t="ficha">Ficha da faca</summary>
+        <dl id="sheet-stats" class="stats"></dl>
+        <label class="check"><input type="checkbox" id="show-dims" checked> Mostrar cotas no desenho</label>
+      </details>
+
+      <details>
+        <summary>Encaixe na folha</summary>
+        <form id="sheet" novalidate>
+          <div class="field"><label for="s-w">Largura da folha</label><input id="s-w" type="number" inputmode="decimal" min="50" value="660"></div>
+          <div class="field"><label for="s-h">Altura da folha</label><input id="s-h" type="number" inputmode="decimal" min="50" value="960"></div>
+          <div class="field"><label for="s-g" data-t="s-g">Espaço entre facas</label><input id="s-g" type="number" inputmode="decimal" min="0" value="5"></div>
+          <div class="field"><label for="s-m">Margem da folha</label><input id="s-m" type="number" inputmode="decimal" min="0" value="10"></div>
+        </form>
+        <p id="nest-result" class="nest" aria-live="polite"></p>
+        <p class="note" data-t="nest-note">Medidas em mm. Conta pela área retangular de cada faca, sem intercalar peças.</p>
+      </details>
+
+      <p class="panel-help">Precisa da arte ou da produção? <a id="talk-dayall" href="https://wa.me/5511950272722?text=Ol%C3%A1%20Dayall%2C%20vim%20pela%20Desdobra%20e%20quero%20um%20or%C3%A7amento" rel="noopener">Fale com a Dayall</a>.</p>
+
+      <!-- sempre à vista, preso ao rodapé da coluna -->
+      <section class="panel-foot" id="step-download">
+        <h2 class="step"><span class="num">3</span><span data-t="h-download">Baixe a faca</span></h2>
+        <div class="downloads">
+          <button type="button" class="dl primary" data-fmt="pdf">Baixar PDF</button>
+          <button type="button" class="dl" data-fmt="svg" aria-label="Baixar SVG">SVG</button>
+          <button type="button" class="dl" data-fmt="dxf" aria-label="Baixar DXF">DXF</button>
+        </div>
+        <p class="note" data-t="dl-note">Escala 1:1, em camadas separadas. Faça uma prova em papel antes de produzir a faca de aço.</p>
+        <!-- aparece depois do download; abaixo dos botões, nunca por cima deles -->
+        <div class="after-dl" id="after-dl" role="status" aria-live="polite" hidden>
+          <p class="after-dl-text" id="after-dl-text"></p>
+          <a class="after-dl-wa" id="after-dl-wa" href="https://wa.me/5511950272722" target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+          <button type="button" class="after-dl-close" id="after-dl-close" aria-label="Fechar aviso">×</button>
+        </div>
+      </section>
+    </aside>
+  </div>
+
+  <!-- celular: medidas resumidas e download sempre ao alcance do polegar -->
+  <div class="mobile-bar" id="mobile-bar">
+    <button type="button" class="mobile-measures" id="mobile-measures" aria-label="Ir para as medidas">
+      <span class="mobile-label">Medidas</span>
+      <span class="mobile-value" id="mobile-value"></span>
+    </button>
+    <button type="button" class="dl primary" data-fmt="pdf">Baixar PDF</button>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
